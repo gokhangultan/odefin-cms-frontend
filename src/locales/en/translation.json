@@ -1,0 +1,383 @@
+{
+    "login": {
+        "title": "Customer Verification System",
+        "subtitle": "Welcome to the Checking operation panel",
+        "phone": "Phone Number",
+        "phone_placeholder": "+90 5XX XXX XX XX",
+        "password": "Password",
+        "login": "Login",
+        "logging_in": "Logging in..."
+    },
+    "menu": {
+        "home": "Home",
+        "identity": "Remote Customer Acquisition",
+        "meeting": "Live Meeting",
+        "documents": "Documents and Contracts",
+        "operations": "Operations Management",
+        "dashboard": "Home",
+        "businesses": "Businesses",
+        "business-management": "Business Management",
+        "user-management": "User Management",
+        "service-management": "Service Management",
+        "content-management": "Content Management",
+        "support-management": "Support Center",
+        "personnel-management": "Personnel Management"
+    },
+    "language": {
+        "title": "Language / Dil",
+        "tr": "Turkish",
+        "en": "English"
+    },
+    "auth": {
+        "logout": "Logout"
+    },
+    "dashboard": {
+        "userId": "User ID",
+        "nameSurname": "Full Name",
+        "nfcTc": "ID Number",
+        "comment": "Comment",
+        "createdDate": "Created Date",
+        "status": "Status",
+        "view": "View",
+        "identityCheck": "Identity Check",
+        "liveMeeting": "Live Meeting",
+        "waiting": "Waiting",
+        "approved": "Approved",
+        "rejected": "Rejected",
+        "kycSuccess": "KYC Success",
+        "kycFail": "KYC Fail",
+        "verificationRate": "Verification Rate",
+        "customerAcquisitionTable": "Customer Acquisition Table",
+        "transactionType": "Transaction Type",
+        "positiveResult": "Positive Result",
+        "negativeResult": "Negative Result",
+        "type": "Type",
+        "allStatus": "All Status",
+        "allTypes": "All Types"
+    },
+    "months": {
+        "0": "January",
+        "1": "February",
+        "2": "March",
+        "3": "April",
+        "4": "May",
+        "5": "June",
+        "6": "July",
+        "7": "August",
+        "8": "September",
+        "9": "October",
+        "10": "November",
+        "11": "December"
+    },
+    "chart": {
+        "applicationChart": "Application Chart",
+        "application": "Application",
+        "3months": "3 Months",
+        "6months": "6 Months",
+        "12months": "12 Months"
+    },
+    "identity": {
+        "title": "Customer Details",
+        "subtitle": "You can view the KYC & KYB status of the selected customer on this page",
+        "tabs": {
+            "identity": "Identity Information",
+            "nfc": "NFC Information",
+            "liveness": "Liveness Verification",
+            "meeting": "Live Meeting",
+            "contracts": "Contracts",
+            "company": "Company Information",
+            "documents": "Documents",
+            "status": "Status"
+        },
+        "loading": "Loading...",
+        "identityTab": {
+            "title": "Identity Information",
+            "frontSide": "ID Front Side",
+            "backSide": "ID Back Side",
+            "userPhoto": "User Photo",
+            "tcNo": "ID Number",
+            "surname": "Surname",
+            "name": "Name",
+            "birthDate": "Birth Date",
+            "serialNo": "Serial Number",
+            "validUntil": "Valid Until",
+            "gender": "Gender",
+            "genderMale": "Male",
+            "genderFemale": "Female",
+            "nationality": "Nationality",
+            "mli": "MLI",
+            "signature": "Signature",
+            "noOcrInfoTitle": "OCR Information Not Found",
+            "noOcrInfoDescription": "There is no identity information scanned with OCR (Optical Character Recognition) for this user."
+        },
+        "header": {
+            "tcNo": "ID No",
+            "lastUpdate": "Last Update",
+            "kyb": "KYB",
+            "kyc": "KYC"
+        },
+        "imageViewer": {
+            "download": "Download",
+            "loading": "Loading...",
+            "viewImage": "Click to view",
+            "invalidFormat": "Invalid file format",
+            "viewError": "An error occurred while viewing the file",
+            "downloadError": "An error occurred while downloading the file",
+            "tryAgain": "Try Again"
+        },
+        "backButton": "Back",
+        "status": {
+            "waiting": "Waiting",
+            "approved": "Approved",
+            "rejected": "Rejected"
+        },
+        "nfcTab": {
+            "title": "NFC Information",
+            "photo": "NFC Photo",
+            "tcNo": "TC Identification No",
+            "name": "Name",
+            "surname": "Surname",
+            "birthDate": "Birth Date",
+            "serialNo": "Serial No",
+            "nationality": "Nationality",
+            "gender": "Gender",
+            "genderMale": "Male",
+            "genderFemale": "Female",
+            "validUntil": "Valid Until",
+            "noNfcInfoTitle": "NFC Information Not Found",
+            "noNfcInfoDescription": "There is no identity information read with NFC (Near Field Communication) for this user."
+        },
+        "livenessTab": {
+            "title": "Liveness Check",
+            "photo": "Liveness Photo",
+            "rateOver70": "The user's face highly matches the face on the ID card.",
+            "rateUnder70": "The user's face has a low match with the face on the ID card.",
+            "info": {
+                "title": "About Liveness Score",
+                "description": "The liveness score indicates how well the user's face matches the face on their ID card. This score is an important part of the identity verification process."
+            },
+            "noLivenessInfoTitle": "Liveness Information Not Found",
+            "noLivenessInfoDescription": "There is no liveness detection data available for this user."
+        }
+    },
+    "common": {
+        "close": "Close",
+        "cancel": "Cancel",
+        "save": "Save",
+        "loading": "Loading...",
+        "error": "Error",
+        "empty": "No Data Found",
+        "emptyDescription": "There is no data available yet.",
+        "comingSoon": {
+            "title": "Coming Soon",
+            "description": "This feature will be available soon",
+            "message": "We'll be here very soon!"
+        },
+        "confirm": "Confirm",
+        "confirmation": {
+            "title": "Are you sure?",
+            "message": "Are you sure you want to perform this action?"
+        },
+        "success": "Success",
+        "confirmReject": "Confirm Reject"
+    },
+    "contracts": {
+        "title": "User Contracts",
+        "new": "Send New Contract",
+        "view": "View",
+        "download": "Download",
+        "select": "Select Contract",
+        "company": "Company",
+        "cancel": {
+            "button": "Cancel Contract",
+            "confirm": "Contract will be cancelled!"
+        },
+        "assign": {
+            "success": "Contracts have been successfully assigned.",
+            "error": "Failed to assign contracts."
+        },
+        "empty": {
+            "title": "No contracts found",
+            "description": "There are no contracts assigned to this user."
+        },
+        "cancelDocumentSet": "Cancel Document Set",
+        "cancelAction": "Cancel Request",
+        "requestSuccess": "Document request has been created successfully",
+        "cancelSuccess": "The document request was successfully cancelled.",
+        "cancelConfirm": {
+            "title": "Cancel Request",
+            "message": "Are you sure you want to cancel this document request? This action cannot be undone.",
+            "confirmButton": "Yes, Cancel"
+        },
+        "status": {
+            "notAdded": "Not Added"
+        }
+    },
+    "company": {
+        "officialInfo": "Official Information",
+        "title": "Title",
+        "type": {
+            "label": "Company Type",
+            "1": "Sole Proprietorship",
+            "2": "Limited Company",
+            "3": "Joint Stock Company",
+            "4": "Cooperative Company",
+            "5": "Individual"
+        },
+        "phone": "Phone",
+        "website": "Website",
+        "taxOffice": "Tax Office",
+        "taxNumber": "Tax Number",
+        "city": "City",
+        "address": "Address",
+        "empty": {
+            "title": "Company Information Not Found",
+            "description": "There is no company (KYB) information available for this user."
+        }
+    },
+    "documents": {
+        "select": "Select Document",
+        "new": "Request New Document",
+        "kyb": "KYB",
+        "kyc": "KYC",
+        "close": "Close",
+        "cancel": "Cancel",
+        "save": "Save",
+        "loading": "Loading...",
+        "error": "Error",
+        "requestedDocuments": "Requested Documents",
+        "requestNewDocument": "Request New Document",
+        "specialDocuments": "Special Requested Documents",
+        "cancelDocumentSet": "Cancel Document Set",
+        "cancelAction": "Cancel Request",
+        "requestSuccess": "Document request has been created successfully",
+        "cancelSuccess": "The document request was successfully cancelled.",
+        "cancelConfirm": {
+            "title": "Cancel Request",
+            "message": "Are you sure you want to cancel this document request? This action cannot be undone.",
+            "confirmButton": "Yes, Cancel"
+        },
+        "approve": "Approve",
+        "reject": "Reject",
+        "download": "Download",
+        "approveSuccess": "Document approved successfully.",
+        "approveError": "An error occurred while approving the document.",
+        "rejectSuccess": "Document rejected successfully.",
+        "rejectError": "An error occurred while rejecting the document.",
+        "rejectionReasonRequired": "Rejection reason is required.",
+        "confirmReject": "Confirm Reject",
+        "review": {
+            "title": "Document Review",
+            "validity": "Validity",
+            "rejectionReason": "Rejection Reason",
+            "rejectionPlaceholder": "Please enter your reason for rejection here...",
+            "tabs": {
+                "image": "Document Image",
+                "uploadInfo": "Upload Information",
+                "rejection": "Rejection Reason"
+            },
+            "autoRequest": {
+                "title": "Automatically Re-requested When Document is Rejected",
+                "message": "When you reject this document, the system automatically notifies the user to re-upload the same document. The request process starts immediately."
+            },
+            "pdfError": "Your browser does not support viewing PDFs this way. Please try downloading it.",
+            "unsupportedFile": "This file format cannot be displayed.",
+            "quickMessages": {
+                "title": "Quick Messages",
+                "blurry": "Blurry image",
+                "incomplete": "Incomplete information",
+                "expired": "Expired document",
+                "wrongDocument": "Wrong document",
+                "lowQuality": "Low quality",
+                "unreadable": "Unreadable"
+            }
+        },
+        "status": {
+            "notAdded": "Not Added"
+        },
+        "empty": {
+            "title": "No documents available to request",
+            "description": "There are no documents requested yet."
+        },
+        "selectSet": "Select Document Set",
+        "customRequest": "Request Custom Document",
+        "customPlaceholder": "Enter document name",
+        "customInfo": "Custom documents are requested only from the selected customer.",
+        "customInfoBold": "They are not added to your document set.",
+        "requestError": "An error occurred while creating the document request.",
+        "emptyRequestedTitle": "No requested documents found"
+    },
+    "status": {
+        "waiting": "Waiting",
+        "approved": "Approved",
+        "rejected": "Rejected",
+        "remoteAcquisitionTitle": "Remote Customer Acquisition Status",
+        "commentLabel": "Status Comment",
+        "commentPlaceholder": "Write your comment...",
+        "saving": "Saving...",
+        "saveChange": "Save Change",
+        "historyTitle": "Status History",
+        "emptyHistoryTitle": "No status history found",
+        "emptyHistoryDesc": "There is no status history for this user yet.",
+        "verificationTitle": "Verification Statuses",
+        "identityVerification": "Identity Verification",
+        "livenessVerification": "Liveness Verification",
+        "meetingVerification": "Live Meeting",
+        "contractVerification": "Contract Approval Status",
+        "documentVerification": "Document Approval Status",
+        "emptyRequestedTitle": "No requested documents found",
+        "status": {
+            "waiting": "Waiting",
+            "approved": "Approved",
+            "rejected": "Rejected",
+            "notAdded": "Not Added"
+        }
+    },
+    "documentsPage": {
+        "stats": {
+            "requestedDocuments": "Requested Documents",
+            "receivedDocuments": "Received Documents",
+            "approvedDocuments": "Approved Documents",
+            "rejectedDocuments": "Rejected Documents"
+        },
+        "lastDocuments": {
+            "title": "Recent Documents",
+            "operationDate": "Operation Date",
+            "customerName": "Customer Name",
+            "operationStatus": "Operation Status",
+            "performedBy": "Performed By",
+            "viewAll": "View All",
+            "loading": "Loading...",
+            "error": "Error:"
+        },
+        "documentSets": {
+            "title": "Document Sets",
+            "setId": "Set ID",
+            "setName": "Set Name",
+            "setDescription": "Set Description",
+            "documentCount": "Document Count",
+            "requestedCount": "Requested Count",
+            "actions": "Actions",
+            "createNewSet": "Create New Set",
+            "edit": "Edit",
+            "deleteSet": "Delete Set"
+        }
+    },
+    "documentsAllPage": {
+        "title": "All Documents",
+        "description": "You can view all documents on this page.",
+        "columns": {
+            "id": "ID",
+            "uploadDate": "Upload Date",
+            "lastOperationDate": "Last Operation Date",
+            "customerFullName": "Customer Full Name",
+            "status": "Status",
+            "performedBy": "Performed By",
+            "actions": "Actions"
+        },
+        "actions": {
+            "view": "View",
+            "customerDetails": "Customer Details"
+        }
+    }
+}

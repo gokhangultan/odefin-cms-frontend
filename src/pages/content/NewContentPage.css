@@ -1,0 +1,466 @@
+/* Quill Editör Özelleştirmeleri */
+.quill-editor-wrapper .ql-toolbar {
+    border: 2px solid #e5e7eb !important;
+    border-bottom: 1px solid #e5e7eb !important;
+    border-radius: 12px 12px 0 0 !important;
+    background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%) !important;
+    padding: 16px !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+}
+
+
+.quill-editor-wrapper .ql-container {
+    border: 2px solid #e5e7eb !important;
+    border-top: 1px solid #e5e7eb !important;
+    border-radius: 0 0 12px 12px !important;
+    font-size: 15px !important;
+    min-height: 350px !important;
+    background: #ffffff !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+}
+
+.ql-editor {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+    line-height: 1.2 !important;
+    color: #1f2937 !important;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+}
+
+/* ReactQuill'in kendi CSS'ini override et */
+.quill-editor-wrapper .ql-editor {
+    line-height: 1.2 !important;
+}
+
+.quill-editor-wrapper .ql-editor p {
+    line-height: 1.2 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.quill-editor-wrapper .ql-editor h1,
+.quill-editor-wrapper .ql-editor h2,
+.quill-editor-wrapper .ql-editor h3,
+.quill-editor-wrapper .ql-editor h4,
+.quill-editor-wrapper .ql-editor h5,
+.quill-editor-wrapper .ql-editor h6 {
+    line-height: 1.2 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.quill-editor-wrapper .ql-editor ul,
+.quill-editor-wrapper .ql-editor ol {
+    line-height: 1.2 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.quill-editor-wrapper .ql-editor li {
+    line-height: 1.2 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Editördeki resimler için güzel stiller */
+.quill-editor-wrapper .ql-editor .editor-image {
+    max-width: 100% !important;
+    height: auto !important;
+    border-radius: 16px !important;
+    margin: 2rem 0 !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15) !important;
+    transition: all 0.3s ease !important;
+    cursor: pointer !important;
+    display: block !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+.quill-editor-wrapper .ql-editor .editor-image:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Resim seçildiğinde */
+.quill-editor-wrapper .ql-editor .editor-image:focus {
+    outline: 3px solid #3b82f6 !important;
+    outline-offset: 2px !important;
+}
+
+/* Resim yükleme animasyonu */
+@keyframes imageLoad {
+    0% {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.quill-editor-wrapper .ql-editor .editor-image {
+    animation: imageLoad 0.4s ease-out !important;
+}
+
+.ql-editor.ql-blank::before {
+    color: #9ca3af !important;
+    font-style: normal !important;
+    font-size: 15px !important;
+    font-weight: 400 !important;
+}
+
+/* Toolbar butonları */
+.ql-toolbar .ql-stroke {
+    stroke: #64748b !important;
+    stroke-width: 1.5 !important;
+}
+
+.ql-toolbar .ql-fill {
+    fill: #64748b !important;
+}
+
+.ql-toolbar button {
+    border-radius: 6px !important;
+    margin: 2px !important;
+    padding: 6px !important;
+    transition: all 0.2s ease !important;
+    background: transparent !important;
+}
+
+.ql-toolbar button:hover {
+    background: rgba(0, 140, 255, 0.1) !important;
+    transform: translateY(-1px) !important;
+}
+
+.ql-toolbar button:hover .ql-stroke {
+    stroke: #008cff !important;
+    stroke-width: 2 !important;
+}
+
+.ql-toolbar button:hover .ql-fill {
+    fill: #008cff !important;
+}
+
+.ql-toolbar button.ql-active {
+    background: rgba(0, 140, 255, 0.15) !important;
+    box-shadow: 0 2px 4px rgba(0, 140, 255, 0.2) !important;
+}
+
+.ql-toolbar button.ql-active .ql-stroke {
+    stroke: #008cff !important;
+    stroke-width: 2 !important;
+}
+
+.ql-toolbar button.ql-active .ql-fill {
+    fill: #008cff !important;
+}
+
+/* Dropdown stilleri */
+.ql-toolbar .ql-picker {
+    color: #6b7280 !important;
+}
+
+.ql-toolbar .ql-picker:hover {
+    color: #008cff !important;
+}
+
+.ql-toolbar .ql-picker.ql-expanded .ql-picker-label {
+    color: #008cff !important;
+}
+
+/* Focus durumu */
+.ql-container:focus-within {
+    border-color: #008cff !important;
+    box-shadow: 0 0 0 3px rgba(0, 140, 255, 0.1) !important;
+}
+
+/* Hata durumu */
+.ql-container.error {
+    border-color: #ef4444 !important;
+}
+
+.ql-container.error:focus-within {
+    border-color: #ef4444 !important;
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1) !important;
+}
+
+/* Liste stilleri */
+.ql-editor ul,
+.ql-editor ol {
+    padding-left: 1.8em !important;
+    margin: 1rem 0 !important;
+}
+
+.ql-editor li {
+    margin-bottom: 0.5em !important;
+    line-height: 1.6 !important;
+}
+
+.ql-editor ul li {
+    position: relative !important;
+}
+
+.ql-editor ul li::marker {
+    color: #008cff !important;
+}
+
+/* Başlık stilleri */
+.ql-editor h1 {
+    font-size: 2.25rem !important;
+    font-weight: 800 !important;
+    margin: 1.5rem 0 1rem 0 !important;
+    color: #111827 !important;
+    line-height: 1.2 !important;
+    letter-spacing: -0.025em !important;
+}
+
+.ql-editor h2 {
+    font-size: 1.875rem !important;
+    font-weight: 700 !important;
+    margin: 1.25rem 0 0.75rem 0 !important;
+    color: #111827 !important;
+    line-height: 1.3 !important;
+    letter-spacing: -0.025em !important;
+}
+
+.ql-editor h3 {
+    font-size: 1.5rem !important;
+    font-weight: 600 !important;
+    margin: 1rem 0 0.5rem 0 !important;
+    color: #111827 !important;
+    line-height: 1.4 !important;
+}
+
+.ql-editor h4 {
+    font-size: 1.25rem !important;
+    font-weight: 600 !important;
+    margin: 0.875rem 0 0.5rem 0 !important;
+    color: #111827 !important;
+    line-height: 1.4 !important;
+}
+
+.ql-editor h5 {
+    font-size: 1.125rem !important;
+    font-weight: 600 !important;
+    margin: 0.75rem 0 0.5rem 0 !important;
+    color: #111827 !important;
+    line-height: 1.4 !important;
+}
+
+.ql-editor h6 {
+    font-size: 1rem !important;
+    font-weight: 600 !important;
+    margin: 0.625rem 0 0.5rem 0 !important;
+    color: #111827 !important;
+    line-height: 1.4 !important;
+}
+
+/* Link stilleri */
+.ql-editor a {
+    color: #008cff !important;
+    text-decoration: none !important;
+    border-bottom: 1px solid #008cff !important;
+    transition: all 0.2s ease !important;
+    padding: 0 2px !important;
+    border-radius: 2px !important;
+}
+
+.ql-editor a:hover {
+    color: #0066cc !important;
+    border-bottom-color: #0066cc !important;
+    background: rgba(0, 140, 255, 0.1) !important;
+}
+
+/* Kod stilleri */
+.ql-editor code {
+    background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%) !important;
+    padding: 0.25rem 0.5rem !important;
+    border-radius: 6px !important;
+    font-family: 'JetBrains Mono', 'Fira Code', 'Courier New', monospace !important;
+    font-size: 0.875em !important;
+    color: #475569 !important;
+    border: 1px solid #e2e8f0 !important;
+    font-weight: 500 !important;
+}
+
+/* Blockquote stilleri */
+.ql-editor blockquote {
+    border-left: 4px solid #008cff !important;
+    padding: 1rem 1.5rem !important;
+    margin: 1.5rem 0 !important;
+    color: #64748b !important;
+    font-style: italic !important;
+    background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%) !important;
+    border-radius: 0 8px 8px 0 !important;
+    position: relative !important;
+}
+
+.ql-editor blockquote::before {
+    content: '"' !important;
+    font-size: 3rem !important;
+    color: #008cff !important;
+    position: absolute !important;
+    top: -0.5rem !important;
+    left: 0.5rem !important;
+    font-family: serif !important;
+    opacity: 0.3 !important;
+}
+
+/* Paragraf stilleri */
+.ql-editor p {
+    margin: 0.75rem 0 !important;
+    line-height: 1.7 !important;
+}
+
+/* Genel editör iyileştirmeleri */
+.ql-editor {
+    scrollbar-width: thin !important;
+    scrollbar-color: #cbd5e1 #f1f5f9 !important;
+}
+
+.ql-editor::-webkit-scrollbar {
+    width: 6px !important;
+}
+
+.ql-editor::-webkit-scrollbar-track {
+    background: #f1f5f9 !important;
+    border-radius: 3px !important;
+}
+
+.ql-editor::-webkit-scrollbar-thumb {
+    background: #cbd5e1 !important;
+    border-radius: 3px !important;
+}
+
+.ql-editor::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8 !important;
+}
+
+/* Resim stilleri */
+.ql-editor img {
+    max-width: 100% !important;
+    height: auto !important;
+    border-radius: 12px !important;
+    margin: 1.5rem 0 !important;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1) !important;
+    transition: all 0.3s ease !important;
+    border: 2px solid transparent !important;
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+.ql-editor img:hover {
+    transform: scale(1.02) !important;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15) !important;
+    border-color: #008cff !important;
+}
+
+.ql-editor img::after {
+    content: '' !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    background: linear-gradient(135deg, rgba(0, 140, 255, 0.1) 0%, rgba(0, 102, 204, 0.1) 100%) !important;
+    opacity: 0 !important;
+    transition: opacity 0.3s ease !important;
+    border-radius: 12px !important;
+}
+
+.ql-editor img:hover::after {
+    opacity: 1 !important;
+}
+
+/* Resim toolbar butonu */
+.ql-toolbar .ql-image {
+    position: relative !important;
+    background: linear-gradient(135deg, #008cff 0%, #0066cc 100%) !important;
+    border-radius: 6px !important;
+    margin: 2px !important;
+    padding: 8px !important;
+    transition: all 0.2s ease !important;
+    box-shadow: 0 2px 4px rgba(0, 140, 255, 0.2) !important;
+}
+
+.ql-toolbar .ql-image::before {
+    content: '' !important;
+    display: block !important;
+    width: 16px !important;
+    height: 16px !important;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='white' viewBox='0 0 24 24'%3E%3Cpath d='M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z'/%3E%3C/svg%3E") !important;
+    background-size: contain !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+}
+
+.ql-toolbar .ql-image:hover {
+    background: linear-gradient(135deg, #0066cc 0%, #004499 100%) !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 8px rgba(0, 140, 255, 0.3) !important;
+}
+
+.ql-toolbar .ql-image:active {
+    transform: translateY(0) !important;
+    box-shadow: 0 2px 4px rgba(0, 140, 255, 0.2) !important;
+}
+
+/* Resim seçim durumu */
+.ql-editor img:focus {
+    outline: 2px solid #008cff !important;
+    outline-offset: 2px !important;
+}
+
+/* Resim yükleme animasyonu */
+@keyframes imageLoad {
+    0% {
+        opacity: 0;
+        transform: scale(0.9) translateY(20px);
+    }
+
+    50% {
+        opacity: 0.7;
+        transform: scale(0.95) translateY(10px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+@keyframes imagePulse {
+    0% {
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    }
+
+    50% {
+        box-shadow: 0 8px 25px rgba(0, 140, 255, 0.3);
+    }
+
+    100% {
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    }
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: -200% 0;
+    }
+
+    100% {
+        background-position: 200% 0;
+    }
+}
+
+.ql-editor img {
+    animation: imageLoad 0.6s ease-out !important;
+}
+
+.ql-editor img.loading {
+    animation: imagePulse 1.5s ease-in-out infinite !important;
+    background: linear-gradient(90deg, #f3f4f6 25%, #e5e7eb 50%, #f3f4f6 75%) !important;
+    background-size: 200% 100% !important;
+    animation: imagePulse 1.5s ease-in-out infinite, shimmer 2s linear infinite !important;
+}

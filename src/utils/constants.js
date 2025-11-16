@@ -1,0 +1,2 @@
+export const BASE_URL = import.meta.env.VITE_API_URL || "https://odefin-cms-api.gentle-wind-0c3c.workers.dev/api/v1/web/admin";
+export const MEDIA_URL = import.meta.env.VITE_MEDIA_URL || "https://odefin-cms-api.gentle-wind-0c3c.workers.dev/"; 

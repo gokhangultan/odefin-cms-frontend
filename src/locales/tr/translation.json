@@ -1,0 +1,381 @@
+{
+    "login": {
+        "title": "Müşteri Doğrulama Sistemi",
+        "subtitle": "Checking operasyon paneline hoşgeldiniz",
+        "phone": "Telefon Numarası",
+        "phone_placeholder": "+90 5XX XXX XX XX",
+        "password": "Şifre",
+        "login": "Giriş Yap",
+        "logging_in": "Giriş Yapılıyor..."
+    },
+    "menu": {
+        "home": "Ana Sayfa",
+        "identity": "Uzaktan Müşteri Edinim",
+        "meeting": "Canlı Görüşme",
+        "documents": "Evraklar ve Sözleşmeler",
+        "operations": "Operasyon Yönetim",
+        "dashboard": "Ana Sayfa",
+        "businesses": "İşletmeler",
+        "business-management": "İşletme Yönetimi",
+        "user-management": "Kullanıcı Yönetimi",
+        "service-management": "Hizmet Yönetimi",
+        "content-management": "İçerik Yönetimi",
+        "support-management": "Destek Merkezi",
+        "personnel-management": "Personel Yönetimi"
+    },
+    "language": {
+        "title": "Dil / Language",
+        "tr": "Türkçe",
+        "en": "İngilizce"
+    },
+    "auth": {
+        "logout": "Çıkış Yap"
+    },
+    "dashboard": {
+        "userId": "Kullanıcı ID",
+        "nameSurname": "Kullanıcı Adı Soyadı",
+        "nfcTc": "TC Kimlik No",
+        "comment": "Yorum",
+        "createdDate": "Oluşturulma Tarihi",
+        "status": "Durum",
+        "view": "Görüntüle",
+        "identityCheck": "Kimlik Kontrolü",
+        "liveMeeting": "Canlı Görüşme",
+        "waiting": "Bekliyor",
+        "approved": "Onaylandı",
+        "rejected": "Reddedildi",
+        "kycSuccess": "KYC Olumlu",
+        "kycFail": "KYC Olumsuz",
+        "verificationRate": "Doğrulama Oranı",
+        "customerAcquisitionTable": "Müşteri Edinim Tablosu",
+        "transactionType": "İşlem Tipi",
+        "positiveResult": "Olumlu Sonuç",
+        "negativeResult": "Olumsuz Sonuç",
+        "type": "Tipi",
+        "allStatus": "Tüm Durumlar",
+        "allTypes": "Tüm Tipler"
+    },
+    "months": {
+        "0": "Ocak",
+        "1": "Şubat",
+        "2": "Mart",
+        "3": "Nisan",
+        "4": "Mayıs",
+        "5": "Haziran",
+        "6": "Temmuz",
+        "7": "Ağustos",
+        "8": "Eylül",
+        "9": "Ekim",
+        "10": "Kasım",
+        "11": "Aralık"
+    },
+    "chart": {
+        "applicationChart": "Başvuru Grafiği",
+        "application": "Ziyaret",
+        "3months": "3 Aylık",
+        "6months": "6 Aylık",
+        "12months": "12 Aylık"
+    },
+    "identity": {
+        "title": "Müşteri Detayları",
+        "subtitle": "Bu sayfada seçtiğiniz müşterinin KYC & KYB durumlarını görüntüleyebilirsiniz",
+        "tabs": {
+            "identity": "Kimlik Bilgileri",
+            "nfc": "NFC Bilgileri",
+            "liveness": "Canlılık Doğrulama",
+            "meeting": "Canlı Görüşme",
+            "contracts": "Sözleşmeler",
+            "company": "Şirket Bilgileri",
+            "documents": "Evraklar",
+            "status": "Durum"
+        },
+        "loading": "Yükleniyor...",
+        "identityTab": {
+            "title": "Kimlik Bilgileri",
+            "frontSide": "Kimlik Ön Yüz",
+            "backSide": "Kimlik Arka Yüz",
+            "userPhoto": "Kullanıcı Fotoğrafı",
+            "tcNo": "T.C. Kimlik No",
+            "surname": "Soyadı",
+            "name": "Adı",
+            "birthDate": "Doğum Tarihi",
+            "serialNo": "Seri No",
+            "validUntil": "Son Geçerlilik Tarihi",
+            "gender": "Cinsiyet",
+            "genderMale": "Erkek",
+            "genderFemale": "Kadın",
+            "nationality": "Uyruk",
+            "mli": "MLI",
+            "signature": "İmza",
+            "noOcrInfoTitle": "OCR Bilgisi Bulunamadı",
+            "noOcrInfoDescription": "Bu kullanıcı için OCR (Optik Karakter Tanıma) ile taranmış herhangi bir kimlik bilgisi bulunmamaktadır."
+        },
+        "header": {
+            "tcNo": "T.C No",
+            "lastUpdate": "Son Güncelleme",
+            "kyb": "KYB",
+            "kyc": "KYC"
+        },
+        "imageViewer": {
+            "download": "İndir",
+            "loading": "Yükleniyor...",
+            "viewImage": "Görüntülemek için tıklayın",
+            "invalidFormat": "Geçersiz dosya formatı",
+            "viewError": "Dosya görüntülenirken bir hata oluştu",
+            "downloadError": "Dosya indirilirken bir hata oluştu",
+            "tryAgain": "Tekrar Dene"
+        },
+        "backButton": "Geri Dön",
+        "status": {
+            "waiting": "Bekliyor",
+            "approved": "Onaylandı",
+            "rejected": "Reddedildi",
+            "notAdded": "Eklenmedi"
+        },
+        "nfcTab": {
+            "title": "NFC Bilgileri",
+            "photo": "NFC Fotoğraf",
+            "tcNo": "TC Kimlik No",
+            "name": "Adı",
+            "surname": "Soyadı",
+            "birthDate": "Doğum Tarihi",
+            "serialNo": "Seri No",
+            "nationality": "Uyruk",
+            "gender": "Cinsiyet",
+            "genderMale": "Erkek",
+            "genderFemale": "Kadın",
+            "validUntil": "Geçerlilik Tarihi",
+            "noNfcInfoTitle": "NFC Bilgisi Bulunamadı",
+            "noNfcInfoDescription": "Bu kullanıcı için NFC (Yakın Alan İletişimi) ile okunmuş herhangi bir kimlik bilgisi bulunmamaktadır."
+        },
+        "livenessTab": {
+            "title": "Canlılık Kontrolü",
+            "photo": "Canlılık Fotoğrafı",
+            "rateOver70": "Kullanıcının yüzü ile kimlik kartındaki yüzü yüksek oranda eşleşmektedir.",
+            "rateUnder70": "Kullanıcının yüzü ile kimlik kartındaki yüzü düşük oranda eşleşmektedir.",
+            "info": {
+                "title": "Canlılık Skoru Hakkında",
+                "description": "Canlılık skoru, kullanıcının yüzü ile kimlik kartındaki yüzünün ne kadar eşleştiğini gösterir. Bu skor, kimlik doğrulama sürecinin önemli bir parçasıdır."
+            },
+            "noLivenessInfoTitle": "Canlılık Bilgisi Bulunamadı",
+            "noLivenessInfoDescription": "Bu kullanıcı için herhangi bir canlılık tespiti verisi bulunmamaktadır."
+        },
+        "meetingTab": {
+            "title": "Görüntülü Görüşme",
+            "photo": "Temsilci Fotoğrafı"
+        }
+    },
+    "common": {
+        "close": "Kapat",
+        "cancel": "Vazgeç",
+        "save": "Kaydet",
+        "loading": "Yükleniyor...",
+        "error": "Hata",
+        "empty": "Veri Bulunamadı",
+        "emptyDescription": "Henüz bir veri bulunmamaktadır.",
+        "comingSoon": {
+            "title": "Yakında",
+            "description": "Bu özellik yakında kullanıma sunulacak",
+            "message": "Çok yakında burada olacağız!"
+        },
+        "confirm": "Onayla",
+        "confirmation": {
+            "title": "Emin misiniz?",
+            "message": "Bu işlemi gerçekleştirmek istediğinizden emin misiniz?"
+        },
+        "success": "Başarılı",
+        "ok": "Tamam"
+    },
+    "contracts": {
+        "title": "Kullanıcı Sözleşmeleri",
+        "new": "Yeni Sözleşme İlet",
+        "view": "Görüntüle",
+        "download": "İndir",
+        "select": "Sözleşme Seçin",
+        "company": "Şirket",
+        "cancel": {
+            "button": "Sözleşmeyi İptal Et",
+            "confirm": "Sözleşme iptal edilecek!"
+        },
+        "assign": {
+            "success": "Sözleşmeler başarıyla atandı.",
+            "error": "Sözleşme atama işlemi başarısız oldu."
+        },
+        "empty": {
+            "title": "Henüz sözleşme bulunmuyor",
+            "description": "Kullanıcıya atanmış herhangi bir sözleşme bulunmuyor."
+        },
+        "cancelDocumentSet": "Evrak Setini İptal Et",
+        "cancelAction": "Evrağı İptal Et",
+        "requestSuccess": "Belge talebi başarıyla oluşturuldu",
+        "cancelSuccess": "Evrak talebi başarıyla iptal edildi.",
+        "cancelConfirm": {
+            "title": "Talebi İptal Et",
+            "message": "Bu evrak talebini iptal etmek istediğinizden emin misiniz? Bu işlem geri alınamaz.",
+            "confirmButton": "Evet, İptal Et"
+        },
+        "status": {
+            "notAdded": "Eklenmedi"
+        }
+    },
+    "company": {
+        "officialInfo": "Resmi Bilgiler",
+        "title": "Ünvan",
+        "type": {
+            "label": "Şirket Tipi",
+            "1": "Şahıs Şirketi",
+            "2": "Limited Şirketi",
+            "3": "Anonim Şirketi",
+            "4": "Kooperatif Şirket",
+            "5": "Bireysel"
+        },
+        "phone": "İletişim Telefonu",
+        "website": "Web Sitesi",
+        "taxOffice": "Vergi Dairesi",
+        "taxNumber": "Vergi No",
+        "city": "İl",
+        "address": "Adres",
+        "empty": {
+            "title": "Şirket Bilgisi Bulunamadı",
+            "description": "Bu kullanıcıya ait herhangi bir şirket (KYB) bilgisi bulunmamaktadır."
+        }
+    },
+    "documents": {
+        "select": "Evrak Seçin",
+        "new": "Yeni Evrak Talep Et",
+        "kyb": "KYB",
+        "kyc": "KYC",
+        "close": "Kapat",
+        "cancel": "İptal",
+        "save": "Kaydet",
+        "loading": "Yükleniyor...",
+        "error": "Hata",
+        "requestedDocuments": "Talep Edilen Evraklar",
+        "requestNewDocument": "Yeni Evrak Talep Et",
+        "specialDocuments": "Özel İstenen Evraklar",
+        "cancelDocumentSet": "Evrak Setini İptal Et",
+        "cancelAction": "Evrağı İptal Et",
+        "requestSuccess": "Belge talebi başarıyla oluşturuldu",
+        "cancelSuccess": "Evrak talebi başarıyla iptal edildi.",
+        "cancelConfirm": {
+            "title": "Talebi İptal Et",
+            "message": "Bu evrak talebini iptal etmek istediğinizden emin misiniz? Bu işlem geri alınamaz.",
+            "confirmButton": "Evet, İptal Et"
+        },
+        "approve": "Onayla",
+        "reject": "Reddet",
+        "download": "İndir",
+        "approveSuccess": "Evrak başarıyla onaylandı.",
+        "approveError": "Evrak onaylanırken bir hata oluştu.",
+        "rejectSuccess": "Evrak başarıyla reddedildi.",
+        "rejectError": "Evrak reddedilirken bir hata oluştu.",
+        "rejectionReasonRequired": "Reddetme nedeni boş bırakılamaz.",
+        "review": {
+            "title": "Evrak İnceleme",
+            "validity": "Geçerlilik",
+            "rejectionReason": "Red Sebebi",
+            "rejectionPlaceholder": "Lütfen reddetme nedeninizi buraya yazın...",
+            "tabs": {
+                "image": "Evrak Görseli",
+                "uploadInfo": "Yükleme Bilgisi",
+                "rejection": "Red Sebebi"
+            },
+            "autoRequest": {
+                "title": "Evrak Reddedildiğinde Otomatik Yeniden Talep Edilir",
+                "message": "Bu evrağı reddettiğinizde, sistem kullanıcıya otomatik olarak aynı evrağı yeniden yüklemesi için bildirim gönderir. Talep süreci hemen başlatılır."
+            },
+            "pdfError": "Tarayıcınız PDF'leri bu şekilde görüntülemeyi desteklemiyor. Lütfen indirmeyi deneyin.",
+            "unsupportedFile": "Bu dosya formatı görüntülenemiyor.",
+            "quickMessages": {
+                "title": "Hızlı Mesajlar",
+                "blurry": "Bulanık görüntü",
+                "incomplete": "Eksik bilgi",
+                "expired": "Süresi dolmuş",
+                "wrongDocument": "Yanlış belge",
+                "lowQuality": "Düşük kalite",
+                "unreadable": "Okunamıyor"
+            }
+        },
+        "status": {
+            "notAdded": "Eklenmedi"
+        },
+        "empty": {
+            "title": "Talep edilebilecek evrak bulunmamaktadır",
+            "description": "Henüz talep edilmiş bir evrak bulunmamaktadır."
+        },
+        "confirmReject": "Reddi Onayla",
+        "selectSet": "Evrak Seti Seçin",
+        "customRequest": "Özel Evrak İsteyin",
+        "customPlaceholder": "Evrak adını yazın",
+        "customInfo": "Özel evraklar sadece seçili olan müşteriden talep edilir.",
+        "customInfoBold": "Evrak setinize eklenmez.",
+        "requestError": "Evrak talebi oluşturulurken bir hata oluştu.",
+        "emptyRequestedTitle": "Talep edilmiş evrak bulunmamaktadır"
+    },
+    "status": {
+        "waiting": "Bekleyen",
+        "approved": "Onaylanan",
+        "rejected": "Reddedilen",
+        "remoteAcquisitionTitle": "Uzaktan Müşteri Edinim Durumu",
+        "commentLabel": "Durum Yorumu",
+        "commentPlaceholder": "Yorumunuzu yazın...",
+        "saving": "Kaydediliyor...",
+        "saveChange": "Değişikliği Kaydet",
+        "historyTitle": "Durum Geçmişi",
+        "emptyHistoryTitle": "Durum geçmişi bulunamadı",
+        "emptyHistoryDesc": "Bu kullanıcı için henüz bir durum geçmişi yok.",
+        "verificationTitle": "Doğrulama Durumları",
+        "identityVerification": "Kimlik Doğrulama",
+        "livenessVerification": "Canlılık Doğrulama",
+        "meetingVerification": "Canlı Görüşme",
+        "contractVerification": "Sözleşme Onay Durumu",
+        "documentVerification": "Evrak Onay Durumu"
+    },
+    "documentsPage": {
+        "stats": {
+            "requestedDocuments": "İstenen Evrak",
+            "receivedDocuments": "Alınan Evrak",
+            "approvedDocuments": "Onaylanan Evrak",
+            "rejectedDocuments": "Reddedilen Evrak"
+        },
+        "lastDocuments": {
+            "title": "Son Evraklar",
+            "operationDate": "İşlem Tarihi",
+            "customerName": "Müşteri Adı",
+            "operationStatus": "İşlem Durumu",
+            "performedBy": "İşlemi Gerçekleştiren",
+            "viewAll": "Tümünü Gör",
+            "loading": "Yükleniyor...",
+            "error": "Hata:"
+        },
+        "documentSets": {
+            "title": "Evrak Setleri",
+            "setId": "Set ID",
+            "setName": "Setin Adı",
+            "setDescription": "Set Açıklaması",
+            "documentCount": "Evrak Sayısı",
+            "requestedCount": "Talep Edilme",
+            "actions": "İşlemler",
+            "createNewSet": "Yeni Set Oluştur",
+            "edit": "Düzenle",
+            "deleteSet": "Seti Sil"
+        }
+    },
+    "documentsAllPage": {
+        "title": "Tüm Evraklar",
+        "description": "Bu sayfada tüm evrakları görüntüleyebilirsiniz.",
+        "columns": {
+            "id": "ID",
+            "uploadDate": "Yükleme Tarihi",
+            "lastOperationDate": "Son İşlem Tarihi",
+            "customerFullName": "Müşteri Adı Soyadı",
+            "status": "Durum",
+            "performedBy": "İşlemi Gerçekleştiren",
+            "actions": "İşlemler"
+        },
+        "actions": {
+            "view": "Görüntüle",
+            "customerDetails": "Müşteri Detayı"
+        }
+    }
+}

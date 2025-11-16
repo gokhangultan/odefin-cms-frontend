@@ -1,0 +1,25 @@
+import i18n from 'i18next';
+import { initReactI18next } from 'react-i18next';
+import tr from './locales/tr/translation.json';
+import en from './locales/en/translation.json';
+
+const savedLang = localStorage.getItem('lang') || 'tr';
+
+i18n
+    .use(initReactI18next)
+    .init({
+        resources: {
+            tr: { translation: tr },
+            en: { translation: en }
+        },
+        lng: savedLang,
+        fallbackLng: savedLang,
+        interpolation: { escapeValue: false }
+    });
+
+// Dil değişikliğini dinle ve localStorage'a kaydet
+i18n.on('languageChanged', (lng) => {
+    localStorage.setItem('lang', lng);
+});
+
+export default i18n; 

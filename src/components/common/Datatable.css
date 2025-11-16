@@ -1,0 +1,8 @@
+th.dt-view-col,
+td.dt-view-col {
+    width: 24px !important;
+    min-width: 24px !important;
+    max-width: 24px !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}

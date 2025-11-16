@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Status Badge Styles */
+.status-badge.status-approved {
+    background: #EAFFF1;
+    color: #17C653;
+    border: 1.5px solid #c0f4d1;
+}
+
+.status-badge.status-rejected {
+    background: #FEE4E2;
+    color: #D92D20;
+    border: 1.5px solid #FDA29B;
+}
+
+.status-badge.status-waiting {
+    background: #FFF8DD;
+    color: #DFA000;
+    border: 1.5px solid #fdeab1;
+}
+
+.status-badge.status-notAdded {
+    background: #F3F4F6;
+    color: #6B7280;
+    border: 1.5px solid #D1D5DB;
+}
